@@ -1,3 +1,4 @@
+# Trigger iOS IPA build: 2026-12-21
 # Unsigned device IPA for personal sideloading (Sideloadly re-signs it).
 # This workflow lives on Chad's fork only. It does not sign, notarize, or upload to App Store Connect.
 name: ios-unsigned-ipa
